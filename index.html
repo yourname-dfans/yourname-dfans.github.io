@@ -1,128 +1,489 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>yourname-dfans | Portfolio</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white; 
-            min-height: 100vh; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center;
-            padding: 20px;
-            text-align: center;
-        }
-        .container {
-            background: rgba(255,255,255,0.15);
-            padding: 40px 30px;
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-            max-width: 500px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-        }
-        .avatar {
-            width: 100px;
-            height: 100px;
-            background: white;
-            border-radius: 50%;
-            margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
-            color: #667eea;
-        }
-        h1 { font-size: 1.8rem; margin-bottom: 8px; }
-        .username { color: #ffd700; font-weight: bold; }
-        p { margin: 12px 0; opacity: 0.95; font-size: 1rem; }
-        .links { margin: 25px 0; }
-        .btn {
-            display: inline-block;
-            margin: 8px;
-            padding: 10px 25px;
-            background: white;
-            color: #667eea;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: 600;
-            transition: all 0.2s;
-        }
-        .btn:hover { 
-            transform: translateY(-2px); 
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-        .projects { 
-            margin-top: 30px; 
-            text-align: left; 
-            background: rgba(255,255,255,0.1);
-            padding: 20px;
-            border-radius: 12px;
-        }
-        .projects h3 { margin-bottom: 15px; color: #ffd700; }
-        .project-item {
-            padding: 12px;
-            margin: 10px 0;
-            background: rgba(255,255,255,0.15);
-            border-radius: 8px;
-        }
-        .project-item a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .project-item a:hover { text-decoration: underline; }
-        footer {
-            margin-top: 30px;
-            font-size: 0.85rem;
-            opacity: 0.8;
-        }
-        @media (max-width: 480px) {
-            .container { padding: 30px 20px; }
-            h1 { font-size: 1.5rem; }
-        }
-    </style>
+  <!-- 🔧 Basic Meta Tags -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="YOURNAME - Full Stack Developer & Freelance Web Designer. Building beautiful websites and solving problems with clean code."/>
+  <meta name="keywords" content="YOURNAME, Full Stack Developer, Web Designer, Freelancer, React, Node.js, Flutter, Portfolio"/>
+  <meta name="author" content="YOURNAME"/>
+  <meta name="robots" content="index, follow"/>
+
+  <!-- 🌐 Open Graph / Social Sharing -->
+  <meta property="og:title" content="YOURNAME | Full Stack Developer"/>
+  <meta property="og:description" content="I build beautiful websites and solve problems with clean, efficient code."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://yourname-dfans.github.io/"/>
+  <meta property="og:image" content="https://yourname-dfans.github.io/assets/profile.jpg"/>
+
+  <!-- 🐦 Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@ASVRathor"/>
+  <meta name="twitter:title" content="YOURNAME | Full Stack Developer"/>
+  <meta name="twitter:description" content="Building beautiful websites and solving problems with code."/>
+  <meta name="twitter:image" content="https://yourname-dfans.github.io/assets/profile.jpg"/>
+
+  <!-- 🎨 Favicon (Add later) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>"/>
+
+  <!-- 🔗 Preconnect for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+
+  <!-- 📦 Google Fonts: Inter + Fira Code -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- 🎨 External CSS -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- 🔍 Structured Data (JSON-LD for SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "YOURNAME",
+    "jobTitle": "Full Stack Developer",
+    "url": "https://yourname-dfans.github.io",
+    "image": "https://yourname-dfans.github.io/assets/profile.jpg",
+    "sameAs": [
+      "https://github.com/yourname-dfans",
+      "https://x.com/ASVRathor",
+      "https://www.instagram.com/yourname_dfans/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Morena",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+
+  <title>YOURNAME | Full Stack Developer & Freelance Web Designer</title>
 </head>
+
 <body>
-    <div class="container">
-        <div class="avatar">👤</div>
-        
-        <h1>Hi, I'm <span class="username">yourname-dfans</span></h1>
-        <p>🎓 Learner | 💻 Developer | 🚀 Builder</p>
-        
-        <div class="links">
-            <a href="https://github.com/yourname-dfans" class="btn" target="_blank">
-                💻 My GitHub
-            </a>
-            <a href="mailto:your-email@gmail.com" class="btn">
-                📧 Contact Me
-            </a>
-        </div>
+  <!-- 🎯 Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
 
-        <div class="projects">
-            <h3>🔥 My Projects:</h3>
-            
-            <div class="project-item">
-                📁 <strong>Project 1</strong><br>
-                <small>Coming soon...</small><br>
-                <a href="#" style="color: #ffd700; font-size: 0.9rem;">View Demo →</a>
-            </div>
-            
-            <div class="project-item">
-                📁 <strong>Project 2</strong><br>
-                <small>Coming soon...</small><br>
-                <a href="#" style="color: #ffd700; font-size: 0.9rem;">View Demo →</a>
-            </div>
-        </div>
+  <!-- 🌙 Theme Toggle Button -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+    <span class="theme-icon dark">🌙</span>
+    <span class="theme-icon light">☀️</span>
+  </button>
 
-        <footer>
-            ✨ Built with ❤️ using GitHub Pages<br>
-            <code>yourname-dfans.github.io</code>
-        </footer>
+  <!-- 🧭 Navigation -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#" class="nav-logo">YOURNAME<span class="dot">.</span></a>
+      
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🏠 Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🟢 Open for Freelance & Internships</div>
+      
+      <h1 class="hero-title">
+        Hi, I'm <span class="highlight" id="typingText">YOURNAME</span>
+      </h1>
+      
+      <p class="hero-subtitle" id="roleText">Full Stack Developer • Freelance Web Designer</p>
+      
+      <p class="hero-bio">
+        I build beautiful websites and solve problems with clean, efficient code.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+      </div>
+
+      <div class="hero-social">
+        <a href="https://github.com/yourname-dfans" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link coming-soon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span class="tooltip">Coming Soon</span>
+        </a>
+        <a href="https://x.com/ASVRathor" target="_blank" rel="noopener" aria-label="X (Twitter)" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/yourname_dfans/" target="_blank" rel="noopener" aria-label="Instagram" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
     </div>
+
+    <div class="hero-image">
+      <div class="image-wrapper">
+        <img src="assets/profile.jpg" alt="YOURNAME - Profile Photo" class="profile-img" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22 viewBox=%220 0 200 200%22><rect width=%22200%22 height=%22200%22 fill=%22%231a1a2e%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%237b68ee%22 font-size=%2280%22 font-family=%22sans-serif%22>👤</text></svg>'"/>
+        <div class="image-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 👤 About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-intro">
+            👋 Hello! I'm <strong>YOURNAME</strong>, a passionate Full Stack Developer and Freelance Web Designer based in <strong>Morena, Madhya Pradesh</strong>.
+          </p>
+          
+          <p>
+            I love transforming ideas into functional, beautiful digital experiences. Whether it's a responsive website, a mobile app, or a full-stack solution — I focus on clean code, user experience, and performance.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-icon">📍</span>
+              <span>Morena, MP, India</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">📧</span>
+              <span>asvrathor@gmail.com</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">💼</span>
+              <span>Available for Freelance & Internships</span>
+            </div>
+          </div>
+
+          <a href="assets/resume.pdf" target="_blank" class="btn btn-outline" download>
+            📄 Download Resume
+          </a>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="10">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="100">0</span>
+            <span class="stat-label">Commits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💻 Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+      
+      <div class="skills-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-card" data-category="frontend">
+          <span class="skill-icon">🟦</span>
+          <span class="skill-name">HTML5</span>
+        </div>
+        <div class="skill-card" data-category="frontend">
+          <span class="skill-icon">🟨</span>
+          <span class="skill-name">CSS3</span>
+        </div>
+        <div class="skill-card" data-category="frontend">
+          <span class="skill-icon">⚛️</span>
+          <span class="skill-name">React.js</span>
+        </div>
+        <div class="skill-card" data-category="frontend">
+          <span class="skill-icon">📱</span>
+          <span class="skill-name">React Native</span>
+        </div>
+        <div class="skill-card" data-category="frontend">
+          <span class="skill-icon">🎨</span>
+          <span class="skill-name">UI/UX Design</span>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-card" data-category="backend">
+          <span class="skill-icon">🟢</span>
+          <span class="skill-name">Node.js</span>
+        </div>
+        <div class="skill-card" data-category="backend">
+          <span class="skill-icon">🗄️</span>
+          <span class="skill-name">MongoDB</span>
+        </div>
+        <div class="skill-card" data-category="backend">
+          <span class="skill-icon">🐬</span>
+          <span class="skill-name">MySQL</span>
+        </div>
+        <div class="skill-card" data-category="backend">
+          <span class="skill-icon">🔥</span>
+          <span class="skill-name">Firebase</span>
+        </div>
+        <div class="skill-card" data-category="backend">
+          <span class="skill-icon">⬇️</span>
+          <span class="skill-name">Supabase</span>
+        </div>
+
+        <!-- Mobile & Game -->
+        <div class="skill-card" data-category="mobile">
+          <span class="skill-icon">🦋</span>
+          <span class="skill-name">Flutter</span>
+        </div>
+        <div class="skill-card" data-category="mobile">
+          <span class="skill-icon">🎮</span>
+          <span class="skill-name">Flutter Flame</span>
+        </div>
+        <div class="skill-card" data-category="mobile">
+          <span class="skill-icon">📱</span>
+          <span class="skill-name">AdMob</span>
+        </div>
+        <div class="skill-card" data-category="mobile">
+          <span class="skill-icon">🕹️</span>
+          <span class="skill-name">Game Dev</span>
+        </div>
+
+        <!-- Tools & Design -->
+        <div class="skill-card" data-category="tools">
+          <span class="skill-icon">🐍</span>
+          <span class="skill-name">Python</span>
+        </div>
+        <div class="skill-card" data-category="tools">
+          <span class="skill-icon">🎨</span>
+          <span class="skill-name">Graphic Design</span>
+        </div>
+        <div class="skill-card" data-category="tools">
+          <span class="skill-icon">🔄</span>
+          <span class="skill-name">Git/GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🚀 Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      
+      <div class="projects-grid">
+        <!-- Project 1: Binary Path -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img src="assets/projects/binary-path.jpg" alt="Binary Path: The Evolution" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 viewBox=%220 0 400 250%22><rect width=%22400%22 height=%22250%22 fill=%22%231a1a2e%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%237b68ee%22 font-size=%2216%22 font-family=%22sans-serif%22>Binary Path Screenshot</text></svg>'"/>
+            <div class="project-badge">🎮 Game</div>
+          </div>
+          
+          <div class="project-content">
+            <h3 class="project-title">Binary Path: The Evolution</h3>
+            <p class="project-desc">An addictive 2D arcade game built with Flutter Flame — where logic meets action.</p>
+            
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Flame Engine</span>
+              <span class="tech-tag">AdMob</span>
+            </div>
+            
+            <div class="project-links">
+              <a href="#" class="project-link" disabled title="Coming Soon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                Code
+              </a>
+              <a href="#" class="project-link" disabled title="Coming Soon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: TaskFlow Pro (Placeholder) -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img src="assets/projects/taskflow.jpg" alt="TaskFlow Pro" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 viewBox=%220 0 400 250%22><rect width=%22400%22 height=%22250%22 fill=%22%231a1a2e%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2300d4ff%22 font-size=%2216%22 font-family=%22sans-serif%22>TaskFlow Pro</text></svg>'"/>
+            <div class="project-badge status-coming">🟡 Coming Soon</div>
+          </div>
+          
+          <div class="project-content">
+            <h3 class="project-title">TaskFlow Pro</h3>
+            <p class="project-desc">A full-stack task management app with real-time sync and team collaboration.</p>
+            
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+            
+            <div class="project-links">
+              <a href="#" class="project-link" disabled>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                Code
+              </a>
+              <a href="#" class="project-link" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: DesignHub (Placeholder) -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img src="assets/projects/designhub.jpg" alt="DesignHub Portfolio Template" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 viewBox=%220 0 400 250%22><rect width=%22400%22 height=%22250%22 fill=%22%231a1a2e%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ffd700%22 font-size=%2216%22 font-family=%22sans-serif%22>DesignHub Template</text></svg>'"/>
+            <div class="project-badge status-free">✅ Free Template</div>
+          </div>
+          
+          <div class="project-content">
+            <h3 class="project-title">DesignHub Portfolio</h3>
+            <p class="project-desc">A clean, responsive portfolio template for freelancers — built with pure HTML/CSS/JS.</p>
+            
+            <div class="project-tech">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            
+            <div class="project-links">
+              <a href="#" class="project-link" disabled>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                Code
+              </a>
+              <a href="https://yourname-dfans.github.io/designhub" class="project-link" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="projects-cta">
+        <p>Want to see more? Check out my <a href="https://github.com/yourname-dfans" target="_blank" class="link-highlight">GitHub profile</a> for all projects!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📬 Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            Have a project in mind? Want to collaborate? Or just want to say hi? I'd love to hear from you!
+          </p>
+
+          <div class="contact-methods">
+            <a href="mailto:asvrathor@gmail.com" class="contact-method">
+              <span class="method-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>asvrathor@gmail.com</span>
+              </div>
+            </a>
+            
+            <button class="contact-method copy-email" id="copyEmail">
+              <span class="method-icon">📋</span>
+              <div>
+                <strong>Copy Email</strong>
+                <span>One-click copy</span>
+              </div>
+            </button>
+
+            <a href="https://github.com/yourname-dfans" target="_blank" class="contact-method">
+              <span class="method-icon">💻</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>View my code</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="social-links-large">
+            <a href="https://github.com/yourname-dfans" target="_blank" class="social-btn">GitHub</a>
+            <a href="#" class="social-btn disabled" title="Coming Soon">LinkedIn</a>
+            <a href="https://x.com/ASVRathor" target="_blank" class="social-btn">X</a>
+            <a href="https://www.instagram.com/yourname_dfans/" target="_blank" class="social-btn">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="https://formsubmit.co/asvrathor@gmail.com" method="POST">
+          <!-- FormSubmit Configuration -->
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://yourname-dfans.github.io/?success=1">
+          <input type="hidden" name="_subject" value="New Message from Portfolio">
+
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Your name"/>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="your@email.com"/>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            Send Message ✨
+          </button>
+          
+          <p class="form-note">🔒 Your data is safe. I never share your information.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🦶 Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">
+          Crafted with <span class="heart">❤️</span> in Morena, MP
+        </p>
+        <p class="footer-text">
+          © <span id="year">2026</span> YOURNAME. All rights reserved.
+        </p>
+        <p class="footer-text">
+          <a href="#home" class="footer-link">Back to Top ↑</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 🔗 Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- 📜 External JavaScript -->
+  <script src="script.js" defer></script>
 </body>
 </html>
