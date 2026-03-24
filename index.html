@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yourname-dfans | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white; 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            background: rgba(255,255,255,0.15);
+            padding: 40px 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            max-width: 500px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #667eea;
+        }
+        h1 { font-size: 1.8rem; margin-bottom: 8px; }
+        .username { color: #ffd700; font-weight: bold; }
+        p { margin: 12px 0; opacity: 0.95; font-size: 1rem; }
+        .links { margin: 25px 0; }
+        .btn {
+            display: inline-block;
+            margin: 8px;
+            padding: 10px 25px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .projects { 
+            margin-top: 30px; 
+            text-align: left; 
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 12px;
+        }
+        .projects h3 { margin-bottom: 15px; color: #ffd700; }
+        .project-item {
+            padding: 12px;
+            margin: 10px 0;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+        }
+        .project-item a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .project-item a:hover { text-decoration: underline; }
+        footer {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        @media (max-width: 480px) {
+            .container { padding: 30px 20px; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="avatar">👤</div>
+        
+        <h1>Hi, I'm <span class="username">yourname-dfans</span></h1>
+        <p>🎓 Learner | 💻 Developer | 🚀 Builder</p>
+        
+        <div class="links">
+            <a href="https://github.com/yourname-dfans" class="btn" target="_blank">
+                💻 My GitHub
+            </a>
+            <a href="mailto:your-email@gmail.com" class="btn">
+                📧 Contact Me
+            </a>
+        </div>
+
+        <div class="projects">
+            <h3>🔥 My Projects:</h3>
+            
+            <div class="project-item">
+                📁 <strong>Project 1</strong><br>
+                <small>Coming soon...</small><br>
+                <a href="#" style="color: #ffd700; font-size: 0.9rem;">View Demo →</a>
+            </div>
+            
+            <div class="project-item">
+                📁 <strong>Project 2</strong><br>
+                <small>Coming soon...</small><br>
+                <a href="#" style="color: #ffd700; font-size: 0.9rem;">View Demo →</a>
+            </div>
+        </div>
+
+        <footer>
+            ✨ Built with ❤️ using GitHub Pages<br>
+            <code>yourname-dfans.github.io</code>
+        </footer>
+    </div>
+</body>
+</html>
